@@ -1,0 +1,20 @@
+name: Feature request
+description: Something is missing.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the open issues and the [roadmap](https://retoldstories.github.io/roadmap.html) first; many features are already planned.
+  - type: textarea
+    id: missing
+    attributes:
+      label: What is missing
+      description: The feature or screen, and what it should do.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+      description: What it is needed for.
